@@ -37,7 +37,7 @@
 
 ## About Me
 
-<!-- QUOTE_START -->"Quality is not an act, it is a habit." — Aristotle<!-- QUOTE_END -->
+<!-- QUOTE_START -->"A good test is one that makes you think." — Michael Bolton<!-- QUOTE_END -->
 
 <br/>
 
