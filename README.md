@@ -37,7 +37,7 @@
 
 ## About Me
 
-<!-- QUOTE_START -->"It always takes longer than you expect, even when you take into account Hofstadter's Law." — Douglas Hofstadter<!-- QUOTE_END -->
+<!-- QUOTE_START -->"The bitterness of poor quality remains long after the sweetness of meeting the schedule has been forgotten." — Karl Wiegers<!-- QUOTE_END -->
 
 <br/>
 
